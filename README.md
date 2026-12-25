@@ -131,3 +131,16 @@ We're transparent about what OptMem currently **does not** support:
 - ❌ iOS SDK is community-maintained
 
 None of these are architectural blockers — just prioritization.
+
+
+## Known Limitations
+
+We're transparent about what OptMem currently **does not** support:
+
+- ❌ No built-in multi-tenancy (coming Q2 2026)
+- ❌ Single-region deployment only (multi-region planned)
+- ❌ No official Windows support (WSL works)
+- ❌ GraphQL not yet implemented (REST is first-class)
+- ❌ iOS SDK is community-maintained
+
+None of these are architectural blockers — just prioritization.
